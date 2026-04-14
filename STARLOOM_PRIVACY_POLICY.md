@@ -2,7 +2,7 @@
 
 **Last updated:** April 14, 2026
 
-**Developer:** AUM Studios (Aseel Shaikh)
+**Developer:** AUM Studios (Ata Ul Munim Shaikh)
 
 This Privacy Policy describes how Starloom ("the App") collects, uses, and shares information when you use our mobile application.
 
@@ -71,7 +71,7 @@ We may update this Privacy Policy from time to time. We will notify you of any c
 
 If you have any questions about this Privacy Policy, please contact us at:
 
-**Email:** aseelshaikh@outlook.com
+**Email:** monimmomin@hotmail.com
 
 ---
 
